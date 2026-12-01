@@ -1,0 +1,13 @@
+.backdrop {
+  position: fixed; inset: 0;
+  background: rgba(0, 0, 0, 0.35);
+  display: flex; align-items: center; justify-content: center;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+.panel {
+  width: 480px; max-width: 90vw;
+  background: #1e1e22; color: #f4f4f6;
+  border: 1px solid #383842; border-radius: 12px;
+  box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+  overflow: hidden; /* padding lives on .switcher */
+}
